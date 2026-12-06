@@ -61,6 +61,10 @@ component in isolation while nothing checked that the pipeline used it.
 
 1. **Data prep** (`data_prep/`) — filter by magnification, group into
    per-material/magnification datasets, stratified train/test split.
+   Frozen since commit `e58cb57`: the manifest, mask, split and
+   Zenodo export code is maintained in the separate
+   `DWalicki95/pu-foam-sem-dataset` repository, so do not edit
+   `data_prep/` here.
 2. **Segmentation** (`scripts/cellpose/run_cellpose_inference.py`) — runs
    a trained Cellpose-SAM model over SEM images, produces `*_masks.tif`.
 3. **Quantitative analysis** (`scripts/quantitative_analysis/`) — turns masks

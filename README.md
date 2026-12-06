@@ -226,6 +226,17 @@ output_directory = Path("/path/to/results")      # ← output dir
 magnification    = 40                            # ← SEM magnification
 ```
 
+## Dataset Preparation Moved
+
+The code that builds the published dataset (inventory manifest,
+instance masks, formulation split and the Zenodo package) is
+maintained in
+[pu-foam-sem-dataset](https://github.com/DWalicki95/pu-foam-sem-dataset).
+It was moved from this repository at commit `e58cb57`. The copy under
+`data_prep/` here is frozen: it is what produced manifest v4, masks v4
+and `split_v1`, and it is no longer edited. Make data preparation
+changes in pu-foam-sem-dataset.
+
 ## Full Analysis Pipeline
 
 End-to-end workflow from raw SEM images to macroscopic material metrics:
